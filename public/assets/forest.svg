@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="440" viewBox="0 0 960 440">
+ <defs>
+  <linearGradient id="mist" x2="0" y2="1">
+   <stop stop-color="#296589" stop-opacity=".75"/><stop offset=".65" stop-color="#64c7b5" stop-opacity=".4"/><stop offset="1" stop-color="#479761"/>
+  </linearGradient>
+  <g id="pine">
+   <path fill="#703e38" d="M-14 0L-9 -145H9L18 0Z"/>
+   <path fill="#a95d3b" d="M-9 -3L-5 -126H7L1 -9Z"/>
+   <path fill="#195e58" d="M0 -319Q-32 -225 -52 -208Q-62 -188 -35 -196L-80 -132Q-89 -108 -48 -120L-94 -62Q-106 -30 -37 -51Q1 -29 42 -54Q108 -31 93 -65L48 -120Q87 -103 78 -135L32 -197Q58 -184 52 -209Z"/>
+   <path fill="#258167" d="M0 -312L-49 -202L-19 -213L-72 -128L-26 -146L-85 -61Q-54 -63 -27 -82L-8 -62L21 -83L73 -70L23 -144L58 -136L9 -213L38 -205Z"/>
+   <path fill="#53b769" d="M0 -304Q-34 -227 -47 -206L-1 -229L26 -218L2 -274M-30 -179L-69 -129L-22 -159L-5 -145L6 -182L-21 -163M-41 -107L-81 -65L-35 -89L-7 -79L-4 -115L-31 -93Z"/>
+   <path fill="#95d961" d="M0 -317L-30 -246L-4 -266L16 -252Z"/>
+  </g>
+  <g id="pair"><use xlink:href="#pine" transform="scale(.78)"/><use xlink:href="#pine" transform="translate(92 4) scale(.6)"/></g>
+  <g id="lights" fill="#fff990">
+   <circle cx="0" cy="0" r="4"/><circle cx="60" cy="-66" r="3"/><circle cx="86" cy="13" r="2"/>
+   <circle cx="0" cy="0" r="10" opacity=".22"/><circle cx="60" cy="-66" r="8" opacity=".22"/>
+  </g>
+ </defs>
+ <path fill="url(#mist)" d="M0 0H960V417H0Z"/>
+ <g opacity=".72">
+  <use xlink:href="#pair" x="105" y="377"/><use xlink:href="#pair" x="318" y="391"/>
+  <use xlink:href="#pair" x="568" y="397"/><use xlink:href="#pair" x="760" y="374"/>
+ </g>
+ <path fill="#399575" d="M0 380Q150 325 312 373T625 369T960 380V417H0Z"/>
+ <use xlink:href="#pine" transform="translate(135 420) scale(1.33)"/>
+ <use xlink:href="#pine" transform="translate(285 417) scale(.92)"/>
+ <use xlink:href="#pine" transform="translate(701 422) scale(1.22)"/>
+ <use xlink:href="#pine" x="846" y="413"/>
+ <use xlink:href="#lights" x="126" y="234"/><use xlink:href="#lights" x="714" y="131"/>
+ <use xlink:href="#lights" x="574" y="321"/><use xlink:href="#lights" x="262" y="346"/>
+ <path fill="#68ba56" d="M0 402Q51 346 97 376Q139 333 165 375Q230 347 272 388Q311 352 370 394Q477 364 569 392Q642 353 670 380Q721 336 741 375Q808 353 819 388Q907 348 960 402V419H0Z"/>
+</svg>

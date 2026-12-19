@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="440" viewBox="0 0 960 440">
+ <defs>
+  <linearGradient id="sunset" x2="0" y2="1"><stop stop-color="#ff8fb6" stop-opacity=".86"/><stop offset=".56" stop-color="#ffd992" stop-opacity=".76"/><stop offset="1" stop-color="#ffdd51" stop-opacity=".25"/></linearGradient>
+  <g id="carrot">
+   <path fill="#62b540" stroke="#428537" stroke-width="3" d="M0 0C-44 -12 -18 -35 -7 -14C-14 -56 14 -50 6 -19C33 -42 34 -6 0 0"/>
+   <path fill="#ff942a" stroke="#b05a24" stroke-width="3" d="M-15 20Q-25 -11 1 -6Q26 -7 16 20Z"/>
+   <path stroke="#e86723" stroke-width="4" d="M-15 4L-4 6M17 11H8"/>
+  </g>
+  <g id="row"><use xlink:href="#carrot"/><use xlink:href="#carrot" x="60"/><use xlink:href="#carrot" x="120"/><use xlink:href="#carrot" x="180"/></g>
+  <g id="tree">
+   <path stroke="#934728" stroke-width="17" fill="none" d="M0 0V-160M0 -40L-52 -105M0 -68L55 -136"/>
+   <path fill="#de607e" d="M-81 -126C-118 -190 -51 -206 -39 -200Q-5 -262 44 -210Q98 -215 94 -156Q134 -87 53 -87Q2 -46 -30 -87Q-117 -76 -81 -126"/>
+   <path fill="#ff9aa0" d="M-81 -126Q-114 -192 -44 -202Q-4 -266 45 -211Q105 -215 95 -155Q118 -93 47 -110Q-3 -80 -28 -113Q-85 -91 -81 -126"/>
+   <path fill="#ffd3ad" d="M-88 -152Q-96 -201 -43 -204Q-3 -263 46 -210Q79 -218 91 -177Q63 -202 41 -180Q-5 -211 -38 -172Q-71 -179 -88 -152"/>
+   <g fill="#fff9d3"><circle cx="-42" cy="-144" r="7"/><circle cx="-33" cy="-154" r="5"/><circle cx="31" cy="-132" r="6"/><circle cx="67" cy="-153" r="8"/><circle cx="-9" cy="-204" r="7"/></g>
+  </g>
+  <pattern id="fence" width="60" height="90" patternUnits="userSpaceOnUse">
+   <path fill="#fff3c6" stroke="#dc9959" stroke-width="4" d="M13 88V21L30 4L47 21V88Z"/>
+  </pattern>
+ </defs>
+ <path fill="url(#sunset)" d="M0 0H960V417H0Z"/>
+ <circle fill="#fff9c5" cx="645" cy="166" r="57"/>
+ <use xlink:href="#tree" transform="translate(121 373) scale(1.12)"/>
+ <use xlink:href="#tree" transform="translate(807 383) scale(1.34)"/>
+ <use xlink:href="#tree" transform="translate(336 363) scale(.65)"/>
+ <path fill="#dc9959" d="M0 315H960V334H0Z"/>
+ <path fill="url(#fence)" d="M0 270H960V360H0Z"/>
+ <path fill="#9eca40" d="M0 352H960V417H0Z"/>
+ <use xlink:href="#row" x="30" y="369"/><use xlink:href="#row" x="270" y="369"/>
+ <use xlink:href="#row" x="510" y="369"/><use xlink:href="#row" x="750" y="369"/>
+ <path fill="#a85735" d="M0 379H960V413H0Z"/>
+ <path fill="#efa752" d="M0 379H960V392H0Z"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="540" viewBox="0 0 960 540">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#65d2fc"/><stop offset=".57" stop-color="#c0f6f6"/><stop offset="1" stop-color="#fffac5"/></linearGradient>
+  <g id="cloud">
+   <path fill="#fffef3" d="M0 61Q1 42 37 43C32 13 71 12 78 26C90 -23 160 -12 156 38C172 24 199 31 199 49Q230 48 233 63Q139 73 0 61"/>
+   <path fill="#e0f8fa" d="M0 61Q22 49 65 54Q83 27 110 48Q147 12 171 53Q214 51 233 63Q158 79 0 61"/>
+   <path stroke="#fffef3" stroke-width="7" stroke-linecap="round" d="M39 83H99M117 83H124"/>
+  </g>
+  <g id="pine" fill="#7dcfb4"><path d="M0 0Q-35 10 -14 -26Q-28 -21 -9 -54Q-17 -50 1 -83Q18 -48 10 -54Q28 -18 16 -26Q43 7 0 0"/></g>
+  <g id="woods"><use xlink:href="#pine"/><use xlink:href="#pine" transform="translate(33 1) scale(.72)"/><use xlink:href="#pine" x="65" y="-9"/><use xlink:href="#pine" x="87" y="12"/></g>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H960V540H0Z"/>
+ <use xlink:href="#cloud" transform="translate(103 96) scale(.85)"/>
+ <use xlink:href="#cloud" transform="translate(653 132) scale(1.12)"/>
+ <use xlink:href="#cloud" transform="translate(363 196) scale(.58)"/>
+ <use xlink:href="#cloud" transform="translate(611 42) scale(.35)"/>
+ <path fill="#e8fcef" d="M0 259Q61 179 122 247Q161 198 230 252Q305 208 371 264Q434 246 476 267Q579 190 646 245Q751 181 813 251Q892 188 960 259V397H0"/>
+ <path fill="#91dcd3" d="M0 300Q69 300 173 239Q209 216 251 246Q339 323 454 315C577 285 579 204 671 256Q767 307 816 277T960 300V410H0"/>
+ <path fill="#a8e9d3" d="M207 232Q270 270 276 322L396 325Q302 281 251 246Q231 231 207 232M622 241Q693 270 690 325L829 286Q758 304 671 256Q648 242 622 241"/>
+ <use xlink:href="#woods" x="28" y="334"/><use xlink:href="#woods" x="266" y="343"/><use xlink:href="#woods" x="383" y="365"/>
+ <use xlink:href="#woods" x="505" y="339"/><use xlink:href="#woods" x="591" y="342"/><use xlink:href="#woods" x="773" y="317"/>
+ <path fill="#b9e881" d="M0 315C152 315 242 270 438 340Q623 381 786 336Q907 315 960 315V440H0"/>
+ <path fill="#92d771" d="M0 363C253 363 318 410 560 325Q708 273 857 343Q901 363 960 363V440H0"/>
+ <path fill="#ceee82" d="M0 393Q340 312 626 377Q819 429 960 393V453H0"/>
+</svg>

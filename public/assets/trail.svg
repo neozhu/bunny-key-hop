@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="190" viewBox="0 0 960 190">
+ <defs>
+  <linearGradient id="grass" x2="0" y2="1"><stop stop-color="#95da42"/><stop offset="1" stop-color="#d6f35a"/></linearGradient>
+  <linearGradient id="soil" x2="0" y2="1"><stop stop-color="#cb7539"/><stop offset="1" stop-color="#efa650"/></linearGradient>
+  <g id="grassTuft" fill="#67b838"><path d="M0 0Q-4 -15 -17 -18Q-16 -5 0 0Q-3 -20 8 -24Q12 -9 0 0Q13 -17 22 -12Q16 -2 0 0"/></g>
+  <g id="flower">
+   <use xlink:href="#grassTuft"/>
+   <path stroke="#42994d" stroke-width="4" d="M0 0L-4 -28"/>
+   <path fill="currentColor" d="M-4 -34C-17 -53 -25 -30 -12 -29C-33 -26 -15 -9 -8 -22C-10 -3 11 -12 0 -24C15 -13 20 -34 4 -31C20 -45 -6 -51 -4 -34"/>
+   <circle cx="-4" cy="-30" r="6" fill="#ffb421"/>
+  </g>
+  <g id="flowers">
+   <use xlink:href="#flower" color="white" transform="translate(37 0) rotate(8)"/>
+   <use xlink:href="#flower" color="#ff8f89" transform="translate(18 6) rotate(-22) scale(.75)"/>
+   <use xlink:href="#flower" color="#fff080" transform="translate(58 4) rotate(22) scale(.56)"/>
+  </g>
+  <g id="shroom" stroke-linejoin="round" stroke-width="3" stroke="#a4502a">
+   <path fill="#fff6d6" d="M-9 -28Q-26 4 0 2Q26 3 9 -27Z"/>
+   <path fill="#ff6544" d="M-32 -26Q-23 -57 1 -58Q22 -58 32 -30Q40 -14 0 -15Q-38 -14 -32 -26"/>
+   <path fill="#dd3f2a" stroke="none" d="M-30 -25Q0 -21 23 -42Q47 -10 -23 -18Z"/>
+   <g fill="#fffad6" stroke="none"><ellipse cx="-12" cy="-42" rx="7" ry="6"/><circle cx="9" cy="-32" r="6"/><circle cx="12" cy="-50" r="3"/></g>
+  </g>
+  <pattern id="turf" width="240" height="190" patternUnits="userSpaceOnUse">
+   <path fill="#559e34" d="M0 67H240V112Q221 135 195 117Q171 151 150 121Q119 139 112 115Q89 140 65 118Q57 136 33 125Q12 129 0 112Z"/>
+   <path fill="#83cc32" d="M0 67H240V102Q220 131 194 109Q175 139 153 111Q125 132 111 106Q83 126 65 108Q43 129 29 115Q14 119 0 102Z"/>
+   <path fill="url(#grass)" d="M0 65H240V96Q220 112 196 101Q174 116 153 99Q127 112 112 99Q89 109 66 98Q27 110 0 96Z"/>
+   <path stroke="#fff78c" stroke-width="5" stroke-linecap="round" d="M9 90H63M77 90H82M156 92H179"/>
+   <path fill="#ffd37a" d="M0 147Q13 133 27 149Q18 156 0 147M130 164Q151 148 163 164Q150 176 130 164M205 143Q219 132 224 144Z"/>
+   <path fill="#c8773a" d="M45 166Q61 145 87 163Q76 182 45 166M134 144L147 138L153 146Z"/>
+   <use xlink:href="#grassTuft" transform="translate(78 70) scale(.58)"/>
+   <use xlink:href="#grassTuft" transform="translate(201 68) scale(.71)"/>
+  </pattern>
+ </defs>
+ <path fill="url(#soil)" d="M0 90H960V190H0Z"/>
+ <path fill="url(#turf)" d="M0 0H960V190H0Z"/>
+ <use xlink:href="#flowers" x="26" y="79"/><use xlink:href="#flowers" x="297" y="82"/>
+ <use xlink:href="#flowers" x="692" y="72"/><use xlink:href="#flowers" x="886" y="76"/>
+ <use xlink:href="#shroom" transform="translate(827 77) rotate(9) scale(1.25)"/>
+ <use xlink:href="#shroom" transform="translate(780 82) rotate(-14) scale(.72)"/>
+ <use xlink:href="#grassTuft" x="805" y="87"/>
+ <use xlink:href="#shroom" transform="translate(126 78) rotate(-12) scale(.7)"/>
+ <use xlink:href="#flowers" transform="translate(53 214) scale(1.7)"/>
+ <use xlink:href="#flowers" transform="translate(869 214) scale(1.5)"/>
+</svg>
